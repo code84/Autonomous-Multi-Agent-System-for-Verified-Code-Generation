@@ -1,0 +1,9 @@
+# Secret Keys
+.env
+
+# Backend Python Environments
+backend/venv/
+backend/__pycache__/
+
+# Frontend Node Modules
+node_modules/
